@@ -85,7 +85,401 @@
   </p>
 </div>
 
-<!-- Card 1 - Retail Analytics 2025 -->
+    
+<!-- Card - Sistema de Gestión Financiera Hotelera -->
+<div class="project-card">
+
+    <h2 class="project-title">
+        Sistema de Gestión Financiera — Hotel Selva Norte
+    </h2>
+
+    <div class="gif-container">
+        <img src="assets/img/gif/hotel-selva-norte.gif"
+             alt="Dashboard Web Interactivo de Gestión Financiera Hotel Selva Norte">
+    </div>
+
+    <section id="gestion-financiera-hotelera">
+
+        <h3>🏨 Dashboard de gestión, control y análisis financiero hotelero</h3>
+
+        <h4>Sobre el proyecto</h4>
+
+        <p>
+            Este proyecto consiste en el desarrollo de una
+            <strong>aplicación web interactiva de gestión y análisis financiero</strong>,
+            orientada al seguimiento de los movimientos económicos,
+            el control de fondos y la administración financiera de un
+            establecimiento hotelero durante el año 2026.
+        </p>
+
+        <p>
+            La solución integra información proveniente de diferentes
+            registros administrativos y financieros, incluyendo
+            cuentas por pagar, conciliación bancaria, movimientos de fondos,
+            cierre y arqueo de caja, control de mercadería,
+            análisis de desvíos, facturación y cuentas por cobrar.
+        </p>
+
+        <p>
+            El objetivo es transformar los
+            <strong>registros financieros y operativos</strong>
+            en información organizada, indicadores y visualizaciones
+            que permitan conocer la situación económica del establecimiento,
+            realizar un seguimiento de los ingresos y egresos,
+            controlar las obligaciones pendientes y facilitar la
+            <strong>toma de decisiones basada en información financiera</strong>.
+        </p>
+
+        <p>
+            El sistema cuenta con distintos módulos de consulta y análisis,
+            filtros por período, indicadores dinámicos y generación
+            de informes en PDF orientados a la presentación de resultados
+            para Gerencia.
+        </p>
+
+        <h4>Objetivos del desarrollo</h4>
+
+        <ul>
+            <li>Controlar el <strong>flujo de fondos</strong> mediante el seguimiento de ingresos, egresos y resultados netos.</li>
+            <li>Analizar la evolución mensual de los movimientos financieros.</li>
+            <li>Identificar la disponibilidad de fondos y las variaciones del saldo.</li>
+            <li>Controlar las cuentas por pagar y sus vencimientos.</li>
+            <li>Realizar el seguimiento de las cuentas por cobrar y los importes pendientes.</li>
+            <li>Analizar la estructura de costos y la distribución de los egresos.</li>
+            <li>Verificar los movimientos bancarios mediante la conciliación.</li>
+            <li>Detectar diferencias y desvíos en los registros financieros.</li>
+            <li>Integrar información de caja, mercadería y facturación.</li>
+            <li>Generar informes financieros para facilitar el seguimiento y la presentación de resultados a Gerencia.</li>
+        </ul>
+
+        <h4>Preparación y validación de datos</h4>
+
+        <p>
+            La información utilizada en el proyecto se organizó en un
+            <strong>libro de Excel</strong> compuesto por diferentes hojas
+            destinadas al registro y seguimiento de las operaciones
+            financieras y administrativas del establecimiento.
+        </p>
+
+        <p>
+            Se trabajó con información de cuentas por pagar,
+            conciliación bancaria, movimientos de fondos, cierre y arqueo
+            de caja, control de mercadería, análisis de desvíos,
+            facturación y cuentas por cobrar.
+        </p>
+
+        <p>
+            Como parte del proceso, se desarrolló un
+            <strong>notebook en Jupyter</strong> para facilitar la
+            actualización y validación de los archivos de datos.
+            Este procedimiento permite comprobar la existencia de las
+            hojas esperadas, verificar la estructura de las columnas
+            y realizar controles básicos sobre fechas, importes
+            y registros duplicados.
+        </p>
+
+        <p>
+            También se incorporó un reporte de validación para
+            identificar posibles inconsistencias antes de utilizar
+            la información. El proceso conserva el archivo original
+            y no modifica automáticamente los registros.
+        </p>
+
+        <p>
+            Posteriormente, la aplicación web utiliza la biblioteca
+            <strong>SheetJS (XLSX)</strong> para leer los datos del
+            archivo Excel mediante JavaScript y alimentar los módulos
+            de consulta, indicadores y visualizaciones.
+        </p>
+
+        <p>
+            Esta organización permite mantener una separación entre
+            los datos de origen, los controles de validación y la
+            presentación de la información financiera.
+        </p>
+
+        <h4>Principales funcionalidades del sistema</h4>
+
+        <p>
+            La aplicación web está organizada en diferentes módulos
+            que permiten consultar y analizar la información financiera
+            y administrativa del establecimiento:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Resumen financiero:</strong> presentación de
+                indicadores generales para obtener una visión rápida
+                de la situación económica del hotel.
+            </li>
+
+            <li>
+                <strong>Flujo de fondos:</strong> seguimiento de ingresos,
+                egresos y resultados netos, con análisis de su evolución
+                mensual.
+            </li>
+
+            <li>
+                <strong>Estructura de costos:</strong> visualización de
+                la distribución de los egresos y comparación de los
+                principales conceptos de costos.
+            </li>
+
+            <li>
+                <strong>Cuentas por pagar:</strong> seguimiento de
+                obligaciones, importes pendientes, pagos realizados
+                y vencimientos.
+            </li>
+
+            <li>
+                <strong>Cuentas por cobrar:</strong> control de los
+                importes facturados, cobros recibidos y saldos pendientes.
+            </li>
+
+            <li>
+                <strong>Conciliación bancaria:</strong> comparación
+                y control de los movimientos registrados para identificar
+                diferencias entre la información financiera y bancaria.
+            </li>
+
+            <li>
+                <strong>Filtros por período:</strong> consulta de la
+                información según el mes seleccionado, facilitando
+                el análisis y seguimiento de los movimientos.
+            </li>
+
+            <li>
+                <strong>Informes para Gerencia:</strong> generación
+                de reportes financieros en PDF para presentar los
+                principales resultados y observaciones.
+            </li>
+        </ul>
+
+        <h4>Principales indicadores financieros</h4>
+
+        <p>
+            El análisis de los registros financieros permitió obtener
+            indicadores para evaluar los movimientos económicos,
+            el cumplimiento de las obligaciones y la situación
+            de los fondos del establecimiento.
+        </p>
+
+        <ul>
+            <li><strong>Movimientos registrados:</strong> 144 operaciones financieras.</li>
+            <li><strong>Total de ingresos:</strong> $36.760.928.</li>
+            <li><strong>Total de egresos:</strong> $23.557.034.</li>
+            <li><strong>Resultado neto:</strong> $13.203.894.</li>
+            <li><strong>Saldo inicial:</strong> $15.000.000.</li>
+            <li><strong>Saldo según registros:</strong> $28.203.894.</li>
+            <li><strong>Cuentas por pagar:</strong> $36.230.000 facturados, $19.703.500 pagados y $16.526.500 pendientes.</li>
+            <li><strong>Cuentas por cobrar:</strong> $47.700.000 facturados, $23.965.000 cobrados y $23.735.000 pendientes.</li>
+            <li><strong>Conciliación bancaria:</strong> diferencia de $650.000 correspondiente a una transferencia registrada en Excel y pendiente de débito bancario.</li>
+        </ul>
+
+        <p>
+            Estos indicadores permiten observar la relación entre
+            los ingresos y egresos, conocer el resultado neto
+            de los movimientos registrados y realizar un seguimiento
+            de las obligaciones de pago y los importes pendientes de cobro.
+        </p>
+
+        <p>
+            También permiten identificar diferencias entre los registros
+            internos y los movimientos bancarios, facilitando el control
+            y la revisión de las operaciones financieras.
+        </p>
+
+        <h4>Análisis del flujo de fondos y estructura de costos</h4>
+
+        <p>
+            El análisis del flujo de fondos permitió evaluar el comportamiento
+            de los ingresos y egresos del establecimiento durante el período
+            enero-diciembre de 2026, identificando las variaciones mensuales
+            y el resultado neto de las operaciones registradas.
+        </p>
+
+        <p>
+            Los registros muestran <strong>ingresos por $36.760.928</strong>
+            y <strong>egresos por $23.557.034</strong>, obteniendo un
+            resultado neto positivo de <strong>$13.203.894</strong>.
+            En los doce meses analizados se registraron resultados netos positivos.
+        </p>
+
+        <p>
+            En cuanto a la composición de los ingresos, la categoría
+            <strong>Alojamiento</strong> representó el principal origen
+            de fondos, con $23.784.133, seguida por
+            <strong>Gastronomía</strong>, con $7.731.673.
+            También se registraron ingresos por excursiones y otros servicios.
+        </p>
+
+        <p>
+            En la estructura de egresos, los conceptos de mayor participación
+            fueron <strong>Sueldos</strong>, con $9.947.420,
+            y <strong>Proveedores</strong>, con $5.673.401.
+            Estos resultados permiten reconocer los principales compromisos
+            económicos del establecimiento.
+        </p>
+
+        <p>
+            La visualización de estos movimientos facilita la comparación
+            entre períodos, el seguimiento de los recursos disponibles
+            y la identificación de las categorías que concentran los mayores
+            ingresos y egresos.
+        </p>
+
+        <p>
+            De esta manera, el análisis financiero aporta información
+            para evaluar el comportamiento de los fondos y acompañar
+            la planificación y el control de la gestión hotelera.
+        </p>
+
+        <h4>Conciliación bancaria y análisis de desvíos</h4>
+
+        <p>
+            El módulo de conciliación bancaria permite comparar los
+            movimientos registrados internamente con los saldos informados
+            por el banco, con el objetivo de identificar diferencias
+            y facilitar el control de las operaciones financieras.
+        </p>
+
+        <p>
+            Durante el período analizado, el saldo según los registros
+            internos fue de <strong>$28.203.894</strong>, mientras que
+            el saldo bancario informado fue de <strong>$28.853.894</strong>.
+            Se identificó una diferencia de <strong>$650.000</strong>,
+            correspondiente a una transferencia registrada en el sistema
+            que se encontraba pendiente de débito bancario.
+        </p>
+
+        <p>
+            La identificación de esta operación permitió explicar la
+            diferencia entre ambos saldos y distinguir un movimiento
+            pendiente de una inconsistencia sin justificar.
+            Este control contribuye a mejorar la trazabilidad de los
+            movimientos y la confiabilidad de la información financiera.
+        </p>
+
+        <h4>Control de cuentas por pagar y cuentas por cobrar</h4>
+
+        <p>
+            El sistema incorpora módulos para realizar el seguimiento
+            de las obligaciones con proveedores y de los importes
+            pendientes de cobro, permitiendo consultar los movimientos,
+            estados y vencimientos de cada operación.
+        </p>
+
+        <p>
+            En las <strong>cuentas por pagar</strong> se registraron
+            facturas por un total de <strong>$36.230.000</strong>,
+            de las cuales se abonaron <strong>$19.703.500</strong>,
+            quedando un saldo pendiente de
+            <strong>$16.526.500</strong>.
+        </p>
+
+        <p>
+            En las <strong>cuentas por cobrar</strong> se registró
+            una facturación total de <strong>$47.700.000</strong>.
+            De ese importe se cobraron <strong>$23.965.000</strong>,
+            mientras que <strong>$23.735.000</strong> permanecían
+            pendientes de cobro.
+        </p>
+
+        <p>
+            Estos controles permiten identificar compromisos de pago,
+            realizar el seguimiento de los saldos pendientes y detectar
+            operaciones vencidas, aportando información útil para
+            organizar los pagos y planificar la disponibilidad de fondos.
+        </p>
+
+        <h4>Informes y presentación de resultados para Gerencia</h4>
+
+        <p>
+            El sistema incorpora la generación de
+            <strong>informes financieros en formato PDF</strong>,
+            orientados a facilitar la presentación y el seguimiento
+            de la situación económica del establecimiento.
+        </p>
+
+        <p>
+            Los reportes reúnen los principales indicadores,
+            movimientos de fondos y resultados del período,
+            permitiendo disponer de información organizada
+            para su revisión y análisis.
+        </p>
+
+        <p>
+            Esta funcionalidad facilita la comunicación de los
+            resultados financieros, contribuye al seguimiento
+            de la gestión y brinda información de apoyo para
+            la planificación y la toma de decisiones.
+        </p>
+
+        <h4>Conclusión</h4>
+
+        <p>
+            El desarrollo de este sistema permitió integrar diferentes
+            procesos administrativos y financieros de un establecimiento
+            hotelero en una aplicación web interactiva, facilitando
+            el seguimiento de los movimientos económicos y el control
+            de la información.
+        </p>
+
+        <p>
+            La incorporación de indicadores, filtros por período,
+            visualizaciones y reportes en PDF permite transformar
+            los registros operativos en información útil para evaluar
+            la situación financiera, identificar compromisos pendientes
+            y acompañar la toma de decisiones.
+        </p>
+
+        <p>
+            El proyecto representa una aplicación práctica de la
+            gestión administrativa hotelera y el análisis de datos,
+            combinando el control financiero con herramientas
+            de visualización y presentación de información para Gerencia.
+        </p>
+
+        <h4>Consideraciones del análisis</h4>
+
+        <p>
+            Los datos utilizados corresponden a un conjunto de
+            información ficticia, elaborado con fines educativos
+            y de demostración para el período enero-diciembre de 2026.
+            Los indicadores y resultados presentados reflejan
+            exclusivamente los registros incluidos en ese conjunto
+            de prueba y no representan información financiera
+            de un establecimiento real.
+        </p>
+
+        <p>
+            El resultado neto informado corresponde a la diferencia
+            entre los ingresos y egresos registrados; no debe
+            interpretarse por sí solo como utilidad contable.
+            Asimismo, las diferencias de conciliación deben
+            analizarse considerando los movimientos pendientes
+            de acreditación o débito bancario.
+        </p>
+
+    </section>
+
+    <p class="project-tech">
+        HTML · CSS · JavaScript · Excel · Jupyter Notebook ·
+        SheetJS · Chart.js · DataTables · jsPDF
+    </p>
+
+    <div class="social-links">
+        <a href="https://github.com/TU_USUARIO/TU_REPOSITORIO"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Ver proyecto en GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+    </div>
+
+</div>
+
+<!-- Card 2 - Retail Analytics 2025 -->
 <div class="project-card">
 
     <h2 class="project-title">
